@@ -1,0 +1,31 @@
+class Viaje:
+    def __init__(self, origen, destino, precio):
+        self.origen = origen
+        self.destino = destino
+        self.precio = float(precio)
+
+#--------------------------------------------------------------------------------------------------------
+print(" --------------------------- si obtamos al objeto e imprimimos la informacion, obtenemos")
+print(" --------------------------- es la direccion de memoria del objeto\n")
+v = Viaje(origen="Madrid", destino="Barcelona", precio=39.9)
+print("print("print(v):", v)")
+print("print("repr(v):", repr(v))")
+
+print("\n---------------------------- por este motivo usamos unos metodos especiales dedicados solo a ")
+print(" --------------------------- hacer las impresiones en pantalla de la informacion ")
+#--------------------------------------------------------------------------------------------------------
+
+#def __repr__(self):
+#        return (
+#           f"Viaje(origen={self.origen!r}, "  # !r para ver internamente los tipos de dato
+#            f"destino={self.destino!r}, "
+#            f"precio={self.precio!r})"
+#        )
+#
+#    def __str__(self):
+#        return f"{self.origen} -> {self.destino} ({self.precio:.2f}€)"
+#
+#v = Viaje(origen="Madrid", destino="Barcelona", precio=39.9)
+#print("print(v):", v)
+#print("repr(v):", repr(v))
+
